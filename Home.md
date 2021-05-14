@@ -1,0 +1,3 @@
+Welcome to the G00347770_Project_MA wiki!
+
+I had a lot of trouble trying to find a unique app to develop, so I decided I would make a slightly enhanced version of the labs that we've done. For the Provinces, I gave them all an additional page to list all of their counties. All the text, bar the headers can be clicked on to navigate to their appropriate pages. I added an extra plugin (Camera) and for the data binding aspect I've added a username and password (User1(x2)) which can also be auto-filled. If you have any questions please contact me at G00347770@GMIT.IE
